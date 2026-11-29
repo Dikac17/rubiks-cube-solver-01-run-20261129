@@ -1,0 +1,6 @@
+*-kit/
+kit/
+node_modules/
+out/
+.output/
+.DS_Store
